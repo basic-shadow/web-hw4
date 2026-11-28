@@ -12,7 +12,7 @@ docker compose up --build
 - App: http://localhost:3000 (log in with `alice` / `password123`, or sign up)
 - API docs (Swagger): http://localhost:8000/docs
 
-## Data model
+## Data model 
 
 ```text
 User 1──1 Profile
